@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>❄ Smart Event Dashboard</h1>
+
+    <div class="dashboard-container">
+
+        <!-- =======================
+             LEFT SECTION (FORM)
+        ======================== -->
+        <div class="form-section">
+            <h2>Add New Event</h2>
+
+            <form id="eventForm">
+
+                <label>
+                    Event Title:
+                    <input type="text" id="eventTitle" required>
+                </label>
+
+                <label>
+                    Event Date:
+                    <input type="date" id="eventDate" required>
+                </label>
+
+                <label>
+                    Category:
+                    <select id="eventCategory" required>
+                        <option value="Conference">Conference</option>
+                        <option value="Workshop">Workshop</option>
+                        <option value="Meetup">Meetup</option>
+                        <option value="Webinar">Webinar</option>
+                        <option value="Social">Social</option>
+                    </select>
+                </label>
+
+                <label>
+                    Description:
+                    <textarea id="eventDescription" required></textarea>
+                </label>
+
+                <button type="submit">Add Event</button>
+
+            </form>
+        </div>
+
+        <!-- =======================
+             RIGHT SECTION (EVENTS)
+        ======================== -->
+        <div class="events-section">
+            <h2>My Events</h2>
+
+            <button id="clearAllBtn">Clear All Events</button>
+            <button id="addSampleBtn">Add Sample Events</button>
+
+            <div id="eventContainer">
+                <div class="empty-state">
+                    No events yet. Add your first event!
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DOM Demo Section (Optional) -->
+    <h2>DOM Manipulation Demo</h2>
+    <div id="demoContent">
+        Press any key to see the difference!
+    </div>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
